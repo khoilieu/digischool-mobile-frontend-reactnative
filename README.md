@@ -1,50 +1,123 @@
-# Welcome to your Expo app 👋
+# 🏫 DIGISchool - Digital School Management System
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A comprehensive mobile application for digital school management, built with React Native and Expo. This app provides a complete solution for managing school activities, schedules, communications, and administrative tasks.
 
-## Get started
+## 📋 What & Why
 
-1. Install dependencies
+**What:** DIGISchool is a cross-platform mobile application designed to streamline school management operations and enhance communication between teachers, students, and administrators.
 
+**Why:** Traditional school management systems are often complex and desktop-bound. DIGISchool brings the power of digital school management to mobile devices, making it accessible anytime, anywhere, and providing a modern, intuitive interface for all stakeholders.
+
+## ✨ Key Features
+
+- **📚 Activity Management** - Create, manage, and track school activities
+- **📅 Schedule Management** - Comprehensive scheduling system for classes and events
+- **👥 User Management** - Manage teachers, students, and administrative accounts
+- **💬 Real-time Messaging** - Built-in chat system for instant communication
+- **📰 News & Announcements** - Share news and important updates
+- **📝 Note-taking System** - Digital note-taking and lesson planning
+- **🔔 Push Notifications** - Real-time notifications for important updates
+- **📊 Attendance Tracking** - Digital roll call and attendance management
+- **📋 Leave Request System** - Streamlined leave request and approval process
+- **📈 Statistics & Reports** - Comprehensive analytics and reporting
+
+## 🛠️ Technologies Used
+
+- **Frontend:** React Native, Expo
+- **Navigation:** Expo Router, React Navigation
+- **UI/UX:** NativeWind (Tailwind CSS), React Native Paper
+- **State Management:** Zustand
+- **Real-time Communication:** Socket.io
+- **Push Notifications:** Firebase Cloud Messaging
+- **File Management:** Expo File System, Document Picker
+- **Rich Text Editing:** React Native Pell Rich Editor
+- **Charts & Analytics:** Custom components
+- **Platform:** Cross-platform (iOS, Android, Web)
+
+## 🚀 Installation & Setup
+
+### Prerequisites
+- Node.js (v18 or higher)
+- npm or yarn
+- Expo CLI
+- Android Studio (for Android development)
+- Xcode (for iOS development, macOS only)
+
+### Installation Steps
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/khoilieu/digischool-mobile-management-reactnative.git
+   cd digischool-mobile-management-reactnative
+   ```
+
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. **Start the development server**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. **Run on specific platforms**
+   ```bash
+   # For Android
+   npm run android
+   
+   # For iOS
+   npm run ios
+   
+   # For Web
+   npm run web
+   ```
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+5. **Run on Expo Go (Recommended for testing)**
+   ```bash
+   # Start the development server
+   npx expo start
+   
+   # Then scan the QR code with:
+   # - Expo Go app on your phone (iOS/Android)
+   # - Camera app on iOS
+   # - Expo Go app on Android
+   ```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### Environment Setup
+- Configure Firebase for push notifications
+- Set up your backend API endpoints in `constants/api.constants.ts`
+- Update app configuration in `app.json` if needed
 
-## Get a fresh project
+## 📖 Usage Guide
 
-When you're ready, run:
+*Đang cập nhật*
 
-```bash
-npm run reset-project
-```
+## 📱 Screenshots & Demo
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+*Đang cập nhật*
 
-## Learn more
+## 📊 Project Status
 
-To learn more about developing your project with Expo, look at the following resources:
+- ✅ **Core Features** - Completed
+- ✅ **User Authentication** - Completed
+- ✅ **Activity Management** - Completed
+- ✅ **Schedule System** - Completed
+- ✅ **Messaging System** - Completed
+- ✅ **Push Notifications** - Completed
+- 🔄 **UI/UX Improvements** - In Progress
+- 🔄 **Performance Optimization** - In Progress
+- 📋 **Testing** - Planned
+- 📋 **Documentation** - In Progress
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 👨‍💻 Author & Contact
 
-## Join the community
+**Khôi Liêu**
 
-Join our community of developers creating universal apps.
+- 📧 **Email:** [khoilieuct03@gmail.com](mailto:khoilieuct03@gmail.com)
+- 💼 **LinkedIn:** [https://www.linkedin.com/in/lieu-khoi-6b4a09322/](https://www.linkedin.com/in/lieu-khoi-6b4a09322/)
+- 🐙 **GitHub:** [@khoilieu](https://github.com/khoilieu)
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+
+*Built with ❤️ using React Native and Expo*
